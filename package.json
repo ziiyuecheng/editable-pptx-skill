@@ -1,0 +1,26 @@
+{
+  "name": "editable-pptx-skill",
+  "version": "0.1.0",
+  "description": "A portable Codex/Claude skill and Node.js toolkit for generating layered editable PowerPoint decks.",
+  "type": "module",
+  "scripts": {
+    "generate-demo": "node scripts/editable-pptx/generate-editable-pptx.mjs scripts/editable-pptx/examples/editable-demo.json --output outputs/pptx/editable-pptx-demo",
+    "validate-demo": "node scripts/editable-pptx/validate-editable-pptx.mjs outputs/pptx/editable-pptx-demo/deck.pptx outputs/pptx/editable-pptx-demo/manifest.json",
+    "demo": "npm run generate-demo && npm run validate-demo",
+    "reconstruct-png": "node scripts/editable-pptx/reconstruct-png-slide.mjs"
+  },
+  "keywords": [
+    "pptx",
+    "powerpoint",
+    "codex-skill",
+    "editable-slides",
+    "pptxgenjs"
+  ],
+  "author": "Fangyuan",
+  "license": "MIT",
+  "dependencies": {
+    "jszip": "^3.10.1",
+    "pptxgenjs": "^4.0.1",
+    "sharp": "^0.33.5"
+  }
+}
