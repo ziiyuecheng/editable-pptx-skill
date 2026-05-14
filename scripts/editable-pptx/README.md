@@ -1,4 +1,4 @@
-# Editable PPTX Generator
+# 可编辑 PPTX 生成器
 
 本工具用于生成“真正可编辑”的 `.pptx`：文本、形状、图表、表格、图标和图片都作为独立 PowerPoint 对象插入，而不是把整页烘焙成一张图片。
 

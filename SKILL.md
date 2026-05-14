@@ -3,10 +3,9 @@ name: 可编辑PPTX生成
 description: >
   生成真正可编辑的 PowerPoint / PPTX，把 AI 生成的 PNG 格式 PPT 页面重建为可编辑 slide，
   以及把 chart page / figure plate 先走 HTML→PNG 再嵌入 PPTX 的可编辑交付流程。
-  Use when the user asks for 可编辑 PPT、可编辑 PPTX、PNG 转可编辑 PPT、图片 PPT 转可编辑、
-  原生对象分层、分图层 PPT、editable PowerPoint, or wants Codex to turn a topic, outline,
-  notes, article, rough idea, or PNG slide screenshot into a layered `.pptx` where text,
-  shapes, charts, tables, icons, and images remain separately selectable instead of being baked into one image.
+  当用户要求可编辑 PPT、可编辑 PPTX、PNG 转可编辑 PPT、图片 PPT 转可编辑、
+  原生对象分层、分图层 PPT，或希望把主题、大纲、笔记、文章、粗略想法、PNG 幻灯片截图
+  转成文字、形状、图表、表格、图标和图片都能分别选中的分层 `.pptx` 时使用。
 ---
 
 # 可编辑 PPTX 生成
